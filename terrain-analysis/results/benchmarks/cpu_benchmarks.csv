@@ -1,0 +1,7 @@
+workload,size,implementation,threads,schedule,time_ms,speedup,verified,max_abs_diff,mismatches
+hillshade,512x512,serial,1,n/a,97.0058,1.0,reference,0.0,0
+hillshade,512x512,openmp,4,dynamic,31.3528,3.094007552754459,PASS,0.0,0
+viewshed,512x512,serial,1,n/a,551.4457,1.0,reference,0.0,0
+viewshed,512x512,openmp,4,dynamic,172.733,3.1924745126872107,PASS,0.0,0
+flood,512x512,serial,1,n/a,118.9966,1.0,reference,0.0,0
+flood,512x512,openmp,4,dynamic,75.7572,1.5707629109840386,PASS,0.0,0

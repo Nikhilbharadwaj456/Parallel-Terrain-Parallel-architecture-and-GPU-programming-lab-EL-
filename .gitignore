@@ -1,0 +1,24 @@
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend build output
+terrain-analysis/frontend/dist/
+
+# Compiled C/MPI/CUDA binaries
+*.exe
+terrain-analysis/serial/*_serial
+terrain-analysis/openmp/*_openmp
+terrain-analysis/mpi/*_mpi
+terrain-analysis/cuda/hillshade_cuda
+terrain-analysis/openacc/hillshade_acc
+
+# Generated binary outputs (keep results/benchmarks/*.csv and *.json!)
+terrain-analysis/results/outputs/*.bin
+terrain-analysis/results/outputs/*.meta
+
+# OS / editor files
+.DS_Store
+Thumbs.db
